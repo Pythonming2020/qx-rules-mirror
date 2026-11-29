@@ -43,9 +43,9 @@
  },
  "mirror/yfamilys_com/SpotifyPremium.conf": {
   "first_seen": "2026-11-26",
-  "last_changed": "2026-11-26",
+  "last_changed": "2026-11-29",
   "last_warned": null,
-  "sha256": "a5aeb7adbb9fe7dfc4da59dfc524b14caef1bca0736b8241c0f0593daebf9507",
-  "size": 2497
+  "sha256": "2421a110b93291b7d2dbc7cfee3d3f547a9870989c61841efac94209c30156f2",
+  "size": 2438
  }
 }

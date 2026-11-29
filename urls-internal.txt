@@ -9,15 +9,13 @@ https://raw.githubusercontent.com/chxm1023/script/main/Rewrite/xzjhz.js
 # --- other:service.2ti.st (1) ---
 https://service.2ti.st/QuanX/Script/jd_tb_price/main.js
 
-# --- other:gist.githubusercontent.com (1) ---
-https://gist.githubusercontent.com/blackmatrix7/f5f780d0f56b319b6ad9848fd080bb18/raw/zheye.min.js
-
 # --- NobyDa (1) ---
 https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/BahamutAnimeAds.sgmodule
 
 # --- chxm102 (1) ---
 https://raw.githubusercontent.com/chxm102
 
+https://gist.githubusercontent.com/blackmatrix7/f5f780d0f56b319b6ad9848fd080bb18/raw/zheye.min.js
 https://github.com/ddgksf2013/Scripts/raw/master/12306.js
 https://github.com/ddgksf2013/Scripts/raw/master/555Ad.js
 https://github.com/ddgksf2013/Scripts/raw/master/ahfs.js
