@@ -1,10 +1,10 @@
 {
  "mirror/devchristian1337_loon-plugins/spot-NoHomeAd.js": {
   "first_seen": "2026-11-26",
-  "last_changed": "2026-11-26",
+  "last_changed": "2026-12-08",
   "last_warned": null,
-  "sha256": "800adfc18990dff80e8ef7d61369dbdc0ea6d361daa1a1407dd6898e045c7150",
-  "size": 3727
+  "sha256": "b70941ad5e8b84ba1ff6d0ddbd60bf8ee82b5f8c8ac676ae11e27ddb176dcae5",
+  "size": 4720
  },
  "mirror/devchristian1337_loon-plugins/spot-NoScrollAd.js": {
   "first_seen": "2026-11-26",
@@ -15,10 +15,10 @@
  },
  "mirror/devchristian1337_loon-plugins/spot-NoSearchAd.js": {
   "first_seen": "2026-11-26",
-  "last_changed": "2026-11-26",
+  "last_changed": "2026-12-08",
   "last_warned": null,
-  "sha256": "8e04c01e1ab86b6602a6a54b1d0ad27cf5b21a4c80f8c70f48ae6bb4489fdee2",
-  "size": 3823
+  "sha256": "26b03cde567825355dce25a303948d9c35fe9307456d2e846f1a6ae2af5c5a0a",
+  "size": 5844
  },
  "mirror/devchristian1337_loon-plugins/spot-gabo.js": {
   "first_seen": "2026-11-26",
@@ -36,16 +36,16 @@
  },
  "mirror/devchristian1337_loon-plugins/spot-proto-ev3.js": {
   "first_seen": "2026-11-26",
-  "last_changed": "2026-11-26",
+  "last_changed": "2026-12-08",
   "last_warned": null,
-  "sha256": "b4b45da2380b9e79040e0a03fbd0052e7ac38785cdbf227613b25bce904cc5b1",
-  "size": 357974
+  "sha256": "2e71f12635099911fa78fbefaa6f04d1739e5b0f2794f4656550543c707c6940",
+  "size": 358188
  },
  "mirror/yfamilys_com/SpotifyPremium.conf": {
   "first_seen": "2026-11-26",
-  "last_changed": "2026-11-29",
+  "last_changed": "2026-12-08",
   "last_warned": null,
-  "sha256": "2421a110b93291b7d2dbc7cfee3d3f547a9870989c61841efac94209c30156f2",
-  "size": 2438
+  "sha256": "0c8c5cb5881c93eb4e842b74e7cdda2a8e534e0246f4d8f8ece892041100b77a",
+  "size": 2147
  }
 }
