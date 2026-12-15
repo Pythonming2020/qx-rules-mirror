@@ -2,6 +2,12 @@
 # (généré par scripts/gen_internal_urls.py — union avec la version précédente)
 # sync.py les télécharge puis réécrit la référence interne vers ce dépôt.
 
+# --- githubdulong (4) ---
+https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/siri-llm/dist/SiriLLM.account.js
+https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/siri-llm/dist/SiriLLM.image.js
+https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/siri-llm/dist/SiriLLM.request.js
+https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/siri-llm/dist/SiriLLM.web.js
+
 # --- chxm1023 (2) ---
 https://raw.githubusercontent.com/chxm1023/script/main/Rewrite/embycrack.js
 https://raw.githubusercontent.com/chxm1023/script/main/Rewrite/xzjhz.js
