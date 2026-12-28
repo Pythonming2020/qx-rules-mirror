@@ -12,6 +12,10 @@ https://raw.githubusercontent.com/Yu9191/wloc/refs/heads/main/dist/wloc-settings
 https://raw.githubusercontent.com/Yu9191/wloc/refs/heads/main/modules/wloc.conf
 https://service.2ti.st/QuanX/Script/jd_tb_price/main.js
 
+# ifflagged/Romeo a supprimé Modules/QuantumultX/ddgksf2013/StartUpAds.conf (2026-12-28, 404 sans successeur)
+# La copie self-hostée _custom/StartUpAds-qx.conf reste générée depuis mirror/ifflagged_Romeo/StartUpAds.conf
+https://raw.githubusercontent.com/ifflagged/Romeo/main/Modules/QuantumultX/ddgksf2013/StartUpAds.conf
+
 # Références inertes (commentaires JS / faute de frappe de l'auteur) — jamais
 # téléchargeables, listées aussi dans .audit-ignore.
 https://raw.githubusercontent.com/chxm1023/script/main/Rewrite/embycrack.js
